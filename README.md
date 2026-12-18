@@ -130,3 +130,14 @@ pathlib
 The project is functional, automated, and ready for real DevOps workflows
 such as CI/CD pipelines, cron jobs, and containerized environments.
 
+### Run the monitoring stack
+
+```bash
+cd monitoring
+cp .env.example .env      # then set your own password in .env
+docker compose up -d
+```
+
+- Prometheus: http://localhost:9090
+- Grafana: http://localhost:3000 (login: admin, password from .env)
+
