@@ -2,3 +2,4 @@ logs/
 *.log
 temp.txt
 test.txt
+.env
